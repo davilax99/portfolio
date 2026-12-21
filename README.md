@@ -5,7 +5,7 @@ Portfolio personal: agentes de IA, automatizaciones y desarrollo web.
 **Web:** https://davilax99.github.io/portfolio/
 
 - Escena 3D con [three.js](https://threejs.org/) controlada por el scroll: el sistema de agentes de
-  [Vitrina Digital](https://davilax99.github.io/) se monta en cuatro fases (captación, producción,
+  [Vitrina Digital](https://vitrina-agencia.vercel.app/) se monta en cuatro fases (captación, producción,
   orquestación y entrega).
 - HTML, CSS y JavaScript sin frameworks ni paso de compilación. Scroll suave con
   [Lenis](https://github.com/darkroomengineering/lenis).

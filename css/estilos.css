@@ -185,7 +185,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .destacado__texto { padding: clamp(28px, 3.4vw, 48px); display: flex; flex-direction: column; justify-content: center; gap: 16px; }
 .destacado__texto h3 { font-size: clamp(30px, 3vw, 44px); letter-spacing: -0.03em; line-height: 1; font-weight: 600; }
 .destacado__texto > p { color: var(--suave); }
-.destacado__texto .boton { align-self: flex-start; margin-top: 6px; }
+.destacado__texto .acciones { margin-top: 6px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chips li { font-family: var(--mono); font-size: 12px; letter-spacing: 0.04em; padding: 6px 10px; border-radius: 6px; border: 1px solid var(--linea); color: var(--suave); }
 
